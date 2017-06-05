@@ -1,0 +1,14 @@
+# Introduction
+Hi! I'm Kacper and participating in this year's edition of Google Summer of Code. Erlangpl is the project I'm developing under GSoC. If you want to learn more about my GSoC project or erlangpl here are the links:
+1. [GSoC](https://summerofcode.withgoogle.com/projects/#5695385677856768)
+2. [erlangpl](https://github.com/erlanglab/erlangpl)  
+
+This wiki was createad to report the progress of work on the project. I'm going to post here, every monday moring, short summary of the previous week and plans for the current. Let's start!
+
+# week 1
+
+Last week I created two PRs: 
+* [First one](https://github.com/mkacper/erlangpl/pull/1) allows to gather basic ETS info (number of ETS, ETS memory usage) from the observed node and send them through websocket to erlangpl React web ui. I also created, in this PR, new React component which provides the cluster view showing basic ETS info on a graph.
+* [This PR](https://github.com/erlanglab/erlangpl/pull/59) makes erlangpl possible to observe multiple nodes in the cluster.  
+
+This week I'm going to use the features mentioned above to gather ETS related information form all the nodes connected to erlangpl and present them in the cluster view.
