@@ -14,6 +14,6 @@ Last week I created two PRs:
 This week I'm going to use the features mentioned above to gather ETS related information form all the nodes connected to erlangpl and present them in the cluster view.
 # week 2
 
-In the previous week I implemented gathering and processing/modeling ETS basic information from the observed nodes. Here you can find the code: https://github.com/mkacper/erlangpl/tree/ets-cluster-view.
+In the previous week I implemented gathering and processing/modeling ETS basic information from all observed nodes in the cluster. Here you can find the code: https://github.com/mkacper/erlangpl/tree/ets-cluster-view.
 
 The feature seems to work quite well but it still requires some improvements like dynamically adding/removing nodes when they become alive or dead. This week I'm going to implement these missing improvements.
