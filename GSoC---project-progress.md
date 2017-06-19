@@ -20,6 +20,6 @@ The feature seems to work quite well but it still requires some improvements lik
 
 # week 3
 
-Last week I was mainly working on a feature which make it possible to dynamically remove silent/dead nodes from the cluster view. I also improved React view by showing ETS allocated memory usage on a pie chart on the edge of a circle which presents particular node.
+Last week I was mainly working on a feature which makes it possible to dynamically remove silent/dead nodes from the cluster view. I also improved React view by showing ETS allocated memory usage on a pie chart on the edge of a circle which presents a particular node.
 
-This week I'm going to work on possibilty to dynamically add and show newly connected node to the cluster on a graph in the React web UI.
+This week I'm going to work on possibilty to dynamically add and show a newly connected node to the cluster on a graph in the React web UI.
