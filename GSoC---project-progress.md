@@ -17,3 +17,9 @@ This week I'm going to use the features mentioned above to gather ETS related in
 In the previous week I implemented gathering and processing/modeling ETS basic information from all observed nodes in the cluster. Here you can find the code: https://github.com/mkacper/erlangpl/tree/ets-cluster-view.
 
 The feature seems to work quite well but it still requires some improvements like dynamically adding/removing nodes when they become alive or dead. This week I'm going to implement these missing improvements.
+
+# week 3
+
+Last week I was mainly working on a feature which make it possible to dynamically remove silent/dead nodes from the cluster view. I also improved React view by showing ETS allocated memory usage on a pie chart on the edge of a circle which presents particular node.
+
+This week I'm going to work on possibilty to dynamically add and show newly connected node to the cluster on a graph in the React web UI.
