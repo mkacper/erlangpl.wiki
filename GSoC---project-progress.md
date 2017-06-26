@@ -23,3 +23,9 @@ The feature seems to work quite well but it still requires some improvements lik
 Last week I was mainly working on a feature which makes it possible to dynamically remove silent/dead nodes from the cluster view. I also improved React view by showing ETS allocated memory usage on a pie chart on the edge of a circle which presents a particular node.
 
 This week I'm going to work on possibilty to dynamically add and show a newly connected node to the cluster on a graph in the React web UI.
+
+# week 4
+
+In the previous week I implemented dynamic discovery of new nodes in the cluster. I also released the new version of [ErlangPL 0.7.0](https://github.com/erlanglab/erlangpl/releases/tag/0.7.0).
+
+Now I'm going to focus on the next view which is an `ets node view`. The view will show all the ETS tables present on a particular node. ETS characteristics, like e.g. memory fragmentation, will be encoded visually on the view.
