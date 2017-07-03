@@ -34,4 +34,4 @@ Now I'm going to focus on the next view which is an `ets node view`. The view wi
 
 Last week I started to work on the `ets cluster view`. I was trying out some of the approaches for the view I was thinking about (e.g. memory fragmentation).
 
-This week I'm going to prototype and test some of the ideas for the view befere making a decision how the final implementation should look like
+This week I'm going to prototype and test some of the ideas for the view befere making a decision how the final implementation should look like.
