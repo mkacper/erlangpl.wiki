@@ -29,3 +29,9 @@ This week I'm going to work on possibilty to dynamically add and show a newly co
 In the previous week I implemented dynamic discovery of new nodes in the cluster. I also released the new version of [ErlangPL 0.7.0](https://github.com/erlanglab/erlangpl/releases/tag/0.7.0).
 
 Now I'm going to focus on the next view which is an `ets node view`. The view will show all the ETS tables present on a particular node. ETS characteristics, like e.g. memory fragmentation, will be encoded visually on the view.
+
+# week 5
+
+Last week I started to work on the `ets cluster view`. I was trying out some of the approaches for the view I was thinking about (e.g. memory fragmentation).
+
+This week I'm going to prototype and test some of the ideas for the view befere making a decision how the final implementation should look like
