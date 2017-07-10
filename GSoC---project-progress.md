@@ -32,6 +32,17 @@ Now I'm going to focus on the next view which is an `ets node view`. The view wi
 
 # week 5
 
-Last week I started to work on the `ets cluster view`. I was trying out some of the approaches for the view I was thinking about (e.g. memory fragmentation).
+Last week I started to work on the `ets node view`. I was trying out some of the approaches for the view I was thinking about (e.g. memory fragmentation).
 
 This week I'm going to prototype and test some of the ideas for the view befere making a decision how the final implementation should look like.
+
+# week 6
+
+Last week I was experimenting with `ets node view` ([see discussion](https://github.com/erlanglab/erlangpl/issues/73)). I wrote the code which provides ETS related metrics like: 
+* memory usage
+* size (number of elements)
+* access time (still in progress)
+
+I tried to present these numerical metrics on the Vizceral graph ([node-view-proto branch](https://github.com/mkacper/erlangpl/tree/ets-node-view-proto)) but it's not the best way to visualise this kind of metrics.
+
+This week I'm going to finish access time feature and try to show the metrics in a table in the React web UI. Maybe `table view` will be better than the Vizceral graph. The code of this view can be found here: https://github.com/mkacper/erlangpl/tree/ets-node-view-tab
