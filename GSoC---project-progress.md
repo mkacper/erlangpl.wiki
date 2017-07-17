@@ -46,3 +46,9 @@ Last week I was experimenting with `ets node view` ([see discussion](https://git
 I tried to present these numerical metrics on the Vizceral graph ([node-view-proto branch](https://github.com/mkacper/erlangpl/tree/ets-node-view-proto)) but it's not the best way to visualise this kind of metrics.
 
 This week I'm going to finish access time feature and try to show the metrics in a table in the React web UI. Maybe `table view` will be better than the Vizceral graph. The code of this view can be found here: https://github.com/mkacper/erlangpl/tree/ets-node-view-tab
+
+# week 7
+
+Last week I finished the feature which provides ETS tables access time statistics. I was working also on the `ets table view` as a prototype of the `ets node view`. The main issue of the table view was the clarity of the table presents the metrics. The problem has been solved (I hope so) by styling the table and dynamic columns selection. The code is accessible on the `ets-node-view-tab` branch.
+
+This week I'm going to choose the best solution for the `ets node view` implementation and if there will be enough time get familiar with The Lock Profiler in the Erlang VM.
