@@ -52,3 +52,9 @@ This week I'm going to finish access time feature and try to show the metrics in
 Last week I finished the feature which provides ETS tables access time statistics. I was also working on the `ets table view` as a prototype of the `ets node view`. The main issue of the table view was the clarity of the table presents the metrics. The problem has been solved (I hope so) by styling the table and dynamic columns selection. The code is accessible on the `ets-node-view-tab` branch.
 
 This week I'm going to choose the best solution for the `ets node view` implementation and if there will be enough time get familiar with The Lock Profiler in the Erlang VM.
+
+# week 8
+
+Last week I chose the `ets table view` as the `ets node view`. I was also working on some details of the view, testing it's functionalities (especially measuring insert/lookup time) and wrote some property based tests.
+
+This week I'm going to fix some bugs in the `ets node view`, write more tests for it, release version 0.8.0 and prepare ErlangPL Demo Day.
