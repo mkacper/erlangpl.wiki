@@ -61,6 +61,6 @@ This week I'm going to fix some bugs in the `ets node view`, write more tests fo
 
 # week 9
 
-In the previous week I finished ETS node view and prepared 0.8.0 release.
+In the previous week I finished the `ETS node view` and prepared 0.8.0 release.
 
 The plan for this week is to release the new version of the EPL and start to work on the third (last) view for the ETS tables.
