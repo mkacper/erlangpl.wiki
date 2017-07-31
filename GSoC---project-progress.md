@@ -58,3 +58,9 @@ This week I'm going to choose the best solution for the `ets node view` implemen
 Last week I chose the `ets table view` as the `ets node view`. I was also working on some details of the view, testing it's functionalities (especially measuring insert/lookup time) and wrote some property based tests.
 
 This week I'm going to fix some bugs in the `ets node view`, write more tests for it, release version 0.8.0 and prepare ErlangPL Demo Day.
+
+# week 9
+
+In the previous week I finished ETS node view and prepared 0.8.0 release.
+
+The plan for this week is to release the new version of the EPL and start to work on the third (last) view for the ETS tables.
