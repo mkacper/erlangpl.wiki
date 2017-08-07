@@ -65,7 +65,7 @@ In the previous week I finished the `ETS node view` and prepared 0.8.0 release.
 
 The plan for this week is to release the new version of the EPL and start to work on the third (last) view for the ETS tables.
 
-# week 9
+# week 10
 
 Last week I released the 0.8.0 version of the ErlangPL. Click [here](https://github.com/erlanglab/erlangpl/releases/tag/0.8.0) for details. I also chaired EPL Demo Day (slides: https://www.slideshare.net/KacperMentel/erlangpl-demo-day-2-august-2017) and started to work on the third view for the ETS tables.
 
