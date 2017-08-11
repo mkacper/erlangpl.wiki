@@ -1,4 +1,4 @@
-# ETS support for Erlang Lab - GSOC Work Product Submission
+# ETS support for Erlang Lab
 
 ## Introduction
 
