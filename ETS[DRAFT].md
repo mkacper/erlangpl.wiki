@@ -1,5 +1,3 @@
-# ETS
-
 ## Introduction
 
 The ETS plugin allows users to analyse ETS performance from different perspectives. The plugin delivers 3 views which can be seen as layers through which you can look at the ETS tables. The idea is simple — if you want to trace a problem related to an ETS table, you start from the top-level view (the most general one) and go down through the subsequent layers (views) until you reach the one that will help you identify the source of the problem you are looking for. The scheme of the views looks as follows: cluster view (shows all the nodes in a cluster) -> node view (shows all ETS tables on a node) -> ETS details (shows more detailed information).
@@ -10,7 +8,7 @@ The ETS plugin allows users to analyse ETS performance from different perspectiv
 
 The ETS plugin with all the functionalities implemented was released in the [erlangpl 0.9.0](https://github.com/erlanglab/erlangpl/releases/tag/0.9.0).
 
-Keep in mind the `ETS node view` and `ETS details view` relay on Erlang tracing techniques. Because of that, `erlangpl` could go down if connects to a system under large load.
+Keep in mind the `ETS node view` and `ETS details view` relay on Erlang tracing techniques. Because of that, `erlangpl` could go down if connects to a system under heavy load.
 
 ### Running step by step
 
@@ -33,3 +31,6 @@ The view will appear when you click on a node (dosen't matter which one) in the 
 
 ### ETS details view
 
+This view will appear when you double click on a particular row in the `ETS node view` table.
+[SCREENCAST]
+It takes some time for the Vizceral to render a graph. The graph is very similar to the one in the Traffic view section. The view visualises an ETS table (the big circle) and the processes (the small circles) which are trying to write to or read from it. There are information on the table representation how many insert/reads a particular table has to handle. The pie chart on the edge of a "table" shows the inserts to inserts + lookups ratio.
