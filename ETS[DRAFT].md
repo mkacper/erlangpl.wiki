@@ -20,13 +20,14 @@ Keep in mind the `ETS node view` and `ETS details view` relay on Erlang tracing 
 ### ETS cluster view
 
 When you click on the ETS icon mentioned in the previous section you will see the `ETS cluster view`.
-[SCREENSHOT]
+![ETS cluster view](https://image.ibb.co/gmZ6wa/ets_cluster.png)
 The view shows all the nodes from the cluster. Eeach node is represented by a circle. There are information on the node representation about the number of the ETS tables present on a node and allocated memory usage for the tables.
 
 ### ETS node view
 
 The view will appear when you click on a node (dosen't matter which one) in the `ETS cluster view`. 
-[SCREENSHOT]
+![ETS node view](https://image.ibb.co/iZaeGa/ets_cluster_screencast.gif)
+
 `ETS node view` shows a table in which every single row presents information about one ETS table from the clicked node. It is possible to choose which columns of the table are visible and sort columns which hold numerical values. See screecast: [SCREENCAST]
 
 ### ETS details view
