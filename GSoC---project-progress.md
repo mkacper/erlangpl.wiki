@@ -70,3 +70,9 @@ The plan for this week is to release the new version of the EPL and start to wor
 Last week I released the 0.8.0 version of the ErlangPL. Click [here](https://github.com/erlanglab/erlangpl/releases/tag/0.8.0) for details. I also chaired EPL Demo Day (slides: https://www.slideshare.net/KacperMentel/erlangpl-demo-day-2-august-2017) and started to work on the third view for the ETS tables.
 
 This week I'm going to continue work on the `ETS details view`. Here is the code of the feature: https://github.com/mkacper/erlangpl/tree/ets-detail-view.
+
+# week 11
+
+In the previous week I was working on the `ETS details view` and preparing the 0.8.1 release. The release will fix `epl_ets` OTP 20 compatibility issue ([PR #80](https://github.com/erlanglab/erlangpl/pull/80)) and the other bug connected with enabling/disabling ETS tracing through websocket ([PR #81](https://github.com/erlanglab/erlangpl/pull/81)). I also drafted the GSOC Work Product Submission, ETS plugin documentation and Quick Start Guid for the EPL.
+
+This week I'm going to release the 0.8.1 and final 0.9.0 version of the EPL (it will contain, among others, `ETS details view`) and work on all the "papers" I drafted last week.
