@@ -6,16 +6,16 @@ The ETS plugin allows users to analyse ETS performance from different perspectiv
 
 ### Important information
 
-The ETS plugin with all the functionalities implemented was released in the [erlangpl 0.9.0](https://github.com/erlanglab/erlangpl/releases/tag/0.9.0).
+The ETS plugin with all the functionalities implemented was released in the [`erlangpl 0.9.0`](https://github.com/erlanglab/erlangpl/releases/tag/0.9.0).
 
 Keep in mind the `ETS node view` and `ETS details view` relay on Erlang tracing techniques. Because of that, `erlangpl` could go down if connects to a system under heavy load.
 
 ### Running step by step
 
-1. Run the erlangpl (follow these steps: )
+1. Run the erlangpl (follow these [steps](https://github.com/erlanglab/erlangpl#quick-start-guide))
 2. Go to web UI http://localhost:37575
-3. Choose ETS icon from the sidebar on the left
-[SCREENSHOT]
+3. Choose the ETS icon from the sidebar on the left
+
 
 ### ETS cluster view
 
