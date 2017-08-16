@@ -28,7 +28,8 @@ The view shows all the nodes from the cluster. Eeach node is represented by a ci
 The view will appear when you click on a node (dosen't matter which one) in the `ETS cluster view`. 
 ![ETS node view](https://image.ibb.co/iZaeGa/ets_cluster_screencast.gif)
 
-`ETS node view` shows a table in which every single row presents information about one ETS table from the clicked node. It is possible to choose which columns of the table are visible and sort columns which hold numerical values. See screecast: [SCREENCAST]
+`ETS node view` shows a table in which every single row presents information about one ETS table from the clicked node. It is possible to choose which columns of the table are visible and sort columns which hold numerical values.
+![ETS node view](https://image.ibb.co/e1tKzv/ets_node_screencast.gif)
 
 ### ETS details view
 
