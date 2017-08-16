@@ -15,7 +15,7 @@ Keep in mind the `ETS node view` and `ETS details view` relay on Erlang tracing 
 1. Run the erlangpl (follow these [steps](https://github.com/erlanglab/erlangpl#quick-start-guide))
 2. Go to web UI http://localhost:37575
 3. Choose the ETS icon from the sidebar on the left
-
+![choose ETS](https://image.ibb.co/jCYrwa/choose_ets.png)
 
 ### ETS cluster view
 
