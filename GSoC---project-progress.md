@@ -73,6 +73,6 @@ This week I'm going to continue work on the `ETS details view`. Here is the code
 
 # week 11
 
-In the previous week I was working on the `ETS details view` and preparing the 0.8.1 release. The release will fix `epl_ets` OTP 20 compatibility issue ([PR #80](https://github.com/erlanglab/erlangpl/pull/80)) and the other bug connected with enabling/disabling ETS tracing through websocket ([PR #81](https://github.com/erlanglab/erlangpl/pull/81)). I also drafted the GSOC Work Product Submission, ETS plugin documentation and Quick Start Guid for the EPL.
+In the previous week I was working on the `ETS details view` and preparing the 0.8.1 release. The release will fix `epl_ets` OTP 20 compatibility issue ([PR #80](https://github.com/erlanglab/erlangpl/pull/80)) and the other bug connected with enabling/disabling ETS tracing through websocket ([PR #81](https://github.com/erlanglab/erlangpl/pull/81)). I also drafted the GSOC Work Product Submission, ETS plugin documentation and Quick Start Guide for the EPL.
 
 This week I'm going to release the 0.8.1 and final 0.9.0 version of the EPL (it will contain, among others, `ETS details view`) and work on all the "papers" I drafted last week.
