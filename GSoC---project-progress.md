@@ -80,4 +80,4 @@ This week I'm going to release the 0.8.1 and final 0.9.0 version of the EPL (it 
 # week 12
 Last week I released the [0.8.1](https://github.com/erlanglab/erlangpl/releases/tag/0.8.1) version of the ErlangPL. I was also preparing the 0.9.0 release, working on the documentation for the EPL and GSOC Work Product Submission.
 
-This week I'm going to release the ErlangPL 0.9.0, finish all the "paperwork" left and start to work on the blog post about ErlangPL use cases. 
+This week I'm going to release the ErlangPL 0.9.0, finish all the "paperwork" and start to work on the blog post about ErlangPL use cases. 
