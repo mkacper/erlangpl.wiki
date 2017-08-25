@@ -2,7 +2,7 @@
 
 ## Introduction
 
-I have been working on the ErlangPL project for a last few months to make it possible to measure and visualise ETS performance. I created three views which allow users analysing ETS tables from different perspectives. The scheme of the views looks as follows: cluster view (shows all the nodes in a cluster) -> node view (shows all ETS tables on a node) -> ETS details (shows more detailed information).
+I have been working on the ErlangPL project over the last few months to make it possible to measure and visualise ETS performance. I created three views which allow users analysing ETS tables from different perspectives. The scheme of the views looks as follows: cluster view (shows all the nodes in a cluster) -> node view (shows all ETS tables on a node) -> ETS details (shows more detailed information).
 
 ## Project status
 
