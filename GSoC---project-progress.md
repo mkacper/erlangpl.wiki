@@ -80,4 +80,9 @@ This week I'm going to release the 0.8.1 and final 0.9.0 version of the EPL (it 
 # week 12
 Last week I released the [0.8.1](https://github.com/erlanglab/erlangpl/releases/tag/0.8.1) version of the ErlangPL. I was also preparing the 0.9.0 release, working on the documentation for the EPL and GSOC Work Product Submission.
 
-This week I'm going to release the ErlangPL 0.9.0, finish all the "paperwork" and start to work on the blog post about ErlangPL use cases. 
+This week I'm going to release the ErlangPL 0.9.0, finish all the "paperwork" and start to work on the blog post about ErlangPL use cases.
+
+# week 13
+It was the last week of work under the Google Summer of Code program. [ErlangPL 0.9.0](https://github.com/erlanglab/erlangpl/releases/tag/0.9.0) was successfully released and all the paperwork was done. The latest release introduces the `ETS details view` which shows all the traffic related to a particular ETS table. 
+
+I also completed the final GSoC evaluation and I've been waiting for the result. [Here](https://github.com/mkacper/erlangpl/wiki/GSOC-Work-Product-Submission) you can find the summary of my GSOC project.
